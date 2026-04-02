@@ -1,0 +1,21 @@
+{
+  "category_id": "apple",
+  "category_name": "Apple",
+  "item_count": 2,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": []
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 399000000000.0,
+        "max": 13590000000000.0
+      }
+    ]
+  }
+}

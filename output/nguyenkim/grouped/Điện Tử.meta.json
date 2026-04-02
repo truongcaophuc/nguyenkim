@@ -1,0 +1,29 @@
+{
+  "category_id": "i-n-t",
+  "category_name": "Điện Tử",
+  "item_count": 122,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": [
+          "Hisense",
+          "LG",
+          "Samsung",
+          "Sony",
+          "TCL",
+          "Toshiba",
+          "Toshiba (Tivi)"
+        ]
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 4290000.0,
+        "max": 687170000000000.0
+      }
+    ]
+  }
+}

@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-output/
 data/
 .openviking/
 .crawl4ai/
@@ -10,3 +9,4 @@ data/
 .env
 .venv/
 ecopharma-demo/dist/
+output/*/all_links.json

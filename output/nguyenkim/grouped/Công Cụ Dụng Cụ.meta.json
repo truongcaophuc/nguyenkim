@@ -1,0 +1,21 @@
+{
+  "category_id": "c-ng-c-d-ng-c",
+  "category_name": "Công Cụ Dụng Cụ",
+  "item_count": 4,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": []
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 1490000000000.0,
+        "max": 4920000000000.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "category_id": "m-y-nh-quay-phim",
+  "category_name": "Máy Ảnh - Quay Phim",
+  "item_count": 1,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": []
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 36410000000000.0,
+        "max": 36410000000000.0
+      }
+    ]
+  }
+}

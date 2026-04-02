@@ -1,0 +1,21 @@
+{
+  "category_id": "s-c-kh-e-v-l-m-p",
+  "category_name": "Sức Khỏe Và Làm Đẹp",
+  "item_count": 8,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": []
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 290000000000.0,
+        "max": 3355000000000.0
+      }
+    ]
+  }
+}

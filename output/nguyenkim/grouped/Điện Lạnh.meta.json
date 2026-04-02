@@ -1,0 +1,34 @@
+{
+  "category_id": "i-n-l-nh",
+  "category_name": "Điện Lạnh",
+  "item_count": 149,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": [
+          "Aqua",
+          "Casper",
+          "Comfee",
+          "Daikin",
+          "Electrolux",
+          "Funiki",
+          "LG",
+          "Mitsubishi Electric",
+          "Panasonic",
+          "Reetech",
+          "Sharp",
+          "Toshiba"
+        ]
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 0.0,
+        "max": 46135000000000.0
+      }
+    ]
+  }
+}

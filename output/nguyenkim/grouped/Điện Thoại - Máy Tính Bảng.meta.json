@@ -1,0 +1,21 @@
+{
+  "category_id": "i-n-tho-i-m-y-t-nh-b-ng",
+  "category_name": "Điện Thoại - Máy Tính Bảng",
+  "item_count": 19,
+  "source": "nguyenkim",
+  "schema": {
+    "attributes": [
+      {
+        "display_name": "Brand",
+        "field": "brand",
+        "values": []
+      },
+      {
+        "display_name": "Price",
+        "field": "price",
+        "min": 1590000000000.0,
+        "max": 48990000000000.0
+      }
+    ]
+  }
+}
