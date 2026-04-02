@@ -1,5 +1,5 @@
 {
-  "category_id": "ph-ki-n-thi-t-b-s",
+  "category_id": "phu-kien-thiet-bi-so",
   "category_name": "Phụ Kiện - Thiết Bị Số",
   "item_count": 8,
   "source": "nguyenkim",
@@ -13,8 +13,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 1490000000000.0,
-        "max": 15000000000000.0
+        "min": 1490000.0,
+        "max": 15000000.0
       }
     ]
   }

@@ -145,7 +145,12 @@ def format_article_entry(record: dict, max_chars: int) -> list:
 
 def build_meta(group_name: str, items: list, is_product: bool = False) -> dict:
     """Build sidecar .meta.json for RAGFlow."""
-    cat_id = re.sub(r"[^a-z0-9]+", "-", group_name.lower()).strip("-")
+    import unicodedata
+    # Normalize Vietnamese → ASCII (Điện Lạnh → dien-lanh)
+    nfkd = unicodedata.normalize("NFKD", group_name.lower())
+    ascii_name = "".join(c for c in nfkd if not unicodedata.combining(c))
+    ascii_name = ascii_name.replace("đ", "d")
+    cat_id = re.sub(r"[^a-z0-9]+", "-", ascii_name).strip("-")
     meta = {
         "category_id": cat_id,
         "category_name": group_name,
@@ -157,7 +162,8 @@ def build_meta(group_name: str, items: list, is_product: bool = False) -> dict:
         prices = []
         for r in items:
             p = r.get("price", "")
-            m = re.match(r"([\d]+)", p.replace(",", "").replace(".", "")) if p else None
+            # Extract number before "VND" — e.g. "7390000 VND" → 7390000
+            m = re.match(r"([\d]+)", p) if p else None
             if m:
                 prices.append(float(m.group(1)))
         meta["schema"] = {

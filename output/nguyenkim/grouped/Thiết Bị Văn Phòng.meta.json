@@ -1,5 +1,5 @@
 {
-  "category_id": "thi-t-b-v-n-ph-ng",
+  "category_id": "thiet-bi-van-phong",
   "category_name": "Thiết Bị Văn Phòng",
   "item_count": 12,
   "source": "nguyenkim",
@@ -13,8 +13,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 3990000000000.0,
-        "max": 69990000000000.0
+        "min": 3990000.0,
+        "max": 69990000.0
       }
     ]
   }

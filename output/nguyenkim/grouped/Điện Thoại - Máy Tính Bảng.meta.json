@@ -1,5 +1,5 @@
 {
-  "category_id": "i-n-tho-i-m-y-t-nh-b-ng",
+  "category_id": "dien-thoai-may-tinh-bang",
   "category_name": "Điện Thoại - Máy Tính Bảng",
   "item_count": 19,
   "source": "nguyenkim",
@@ -13,8 +13,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 1590000000000.0,
-        "max": 48990000000000.0
+        "min": 1590000.0,
+        "max": 48990000.0
       }
     ]
   }

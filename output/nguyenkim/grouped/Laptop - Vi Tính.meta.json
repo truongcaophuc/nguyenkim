@@ -1,5 +1,5 @@
 {
-  "category_id": "laptop-vi-t-nh",
+  "category_id": "laptop-vi-tinh",
   "category_name": "Laptop - Vi Tính",
   "item_count": 29,
   "source": "nguyenkim",
@@ -13,8 +13,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 549000000000.0,
-        "max": 145744500000000.0
+        "min": 549000.0,
+        "max": 145744500.0
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "category_id": "gia-d-ng",
+  "category_id": "gia-dung",
   "category_name": "Gia Dụng",
   "item_count": 61,
   "source": "nguyenkim",
@@ -17,8 +17,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 590000.0,
-        "max": 51000000000000.0
+        "min": 79000.0,
+        "max": 51000000.0
       }
     ]
   }

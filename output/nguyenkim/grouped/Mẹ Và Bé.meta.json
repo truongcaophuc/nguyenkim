@@ -1,5 +1,5 @@
 {
-  "category_id": "m-v-b",
+  "category_id": "me-va-be",
   "category_name": "Mẹ Và Bé",
   "item_count": 10,
   "source": "nguyenkim",
@@ -13,8 +13,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 99000000000.0,
-        "max": 2043000000000.0
+        "min": 99000.0,
+        "max": 2043000.0
       }
     ]
   }

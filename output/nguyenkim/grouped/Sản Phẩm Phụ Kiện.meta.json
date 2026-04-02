@@ -1,5 +1,5 @@
 {
-  "category_id": "s-n-ph-m-ph-ki-n",
+  "category_id": "san-pham-phu-kien",
   "category_name": "Sản Phẩm Phụ Kiện",
   "item_count": 25,
   "source": "nguyenkim",
@@ -13,8 +13,8 @@
       {
         "display_name": "Price",
         "field": "price",
-        "min": 75000000000.0,
-        "max": 7490000000000.0
+        "min": 75000.0,
+        "max": 7490000.0
       }
     ]
   }

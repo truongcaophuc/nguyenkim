@@ -1,5 +1,5 @@
 {
-  "category_id": "i-n-l-nh",
+  "category_id": "dien-lanh",
   "category_name": "Điện Lạnh",
   "item_count": 149,
   "source": "nguyenkim",
@@ -27,7 +27,7 @@
         "display_name": "Price",
         "field": "price",
         "min": 0.0,
-        "max": 46135000000000.0
+        "max": 46135000.0
       }
     ]
   }

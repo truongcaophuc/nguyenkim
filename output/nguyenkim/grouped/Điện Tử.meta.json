@@ -1,5 +1,5 @@
 {
-  "category_id": "i-n-t",
+  "category_id": "dien-tu",
   "category_name": "Điện Tử",
   "item_count": 122,
   "source": "nguyenkim",
@@ -22,7 +22,7 @@
         "display_name": "Price",
         "field": "price",
         "min": 4290000.0,
-        "max": 687170000000000.0
+        "max": 687170000.0
       }
     ]
   }
