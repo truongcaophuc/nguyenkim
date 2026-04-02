@@ -1,0 +1,62 @@
+  output/ecopharma/grouped/
+  ├── Sản phẩm - QIK.md           4 SP
+  ├── Sản phẩm - ALIPAS.md        2 SP
+  ├── Sản phẩm - ANGELA GOLD.md   3 SP
+  ├── Sản phẩm - FAZ.md           1 SP
+  ├── Sản phẩm - HEWEL.md         1 SP
+  ├── Sản phẩm - JEX.md           3 SP
+  ├── Sản phẩm - OTIV.md          3 SP
+  ├── Sản phẩm - RITANA.md        2 SP
+  ├── Sản phẩm - WIT.md           3 SP
+  ├── Tin tức - FAQ.md             9 entries
+  ├── Giới thiệu.md              22 entries
+  ├── Chính sách.md               9 entries
+  ├── Hệ thống nhà thuốc.md       3 entries
+  └── Liên hệ.md                  1 entry
+
+Hoạt động. Tóm tắt 2 scripts:
+
+  Script 1: ragflow_create_dataset.py
+
+  python ragflow_create_dataset.py \
+    --api-key ragflow-xxxxx \
+    --base-url https://ragflow.demo.securityzone.vn \
+    --name "Ecopharma"
+  Tạo dataset với config: delimiter=---, chunk_token_num=1, raptor=true
+
+  Script 2: ragflow_upload.py
+
+  # Upload tất cả
+  python ragflow_upload.py \
+    --api-key ragflow-xxxxx \
+    --dataset-name "Ecopharma" \
+    --input ./output/ecopharma/grouped
+
+  # Upload giới hạn 5 files
+  python ragflow_upload.py ... --limit 5
+
+  # Upload file cụ thể
+  python ragflow_upload.py ... --files "Sản phẩm.md" "Thuốc.md"
+
+  # Upload không parse (parse sau trên UI)
+  python ragflow_upload.py ... --no-parse
+
+  Full flow
+
+  # 1. Crawl
+  python crawl_site.py --url https://ecopharma.com.vn/ --max-pages 500 --format jsonl --output ./output/ecopharma
+
+  # 2. Group by category (1 file = 1 category, --- delimiter giữa entries)
+  python group_by_category.py --input ./output/ecopharma/crawl_results.jsonl --output ./output/ecopharma/grouped
+
+  # 3. Create dataset
+  python ragflow_create_dataset.py --api-key ragflow-xxxxx --name "Ecopharma"
+
+  # 4. Upload + parse
+  python ragflow_upload.py --api-key ragflow-xxxxx --dataset-name "Ecopharma" --input ./output/ecopharma/grouped
+
+  Check trên UI xem 5 files đã parse chưa?
+
+
+
+  nohup python -m http.server 8898 

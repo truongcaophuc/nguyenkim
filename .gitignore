@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+data/
+.openviking/
+.crawl4ai/
+*.db
+*.db.backup*
+.env
+.venv/
+ecopharma-demo/dist/
